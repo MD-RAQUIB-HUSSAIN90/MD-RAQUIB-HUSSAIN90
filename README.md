@@ -5,7 +5,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=md-raquib-hussain90" alt="md-raquib-hussain90" /></a> </p>
 
-- 🌱 I’m currently learning **React.js and Frontend**
+- 🌱 I’m currently learning **React.js and Backend*
 
 - 👯 I’m looking to collaborate on **Frontend projects**
 
